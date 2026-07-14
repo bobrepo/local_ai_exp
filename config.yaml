@@ -1,0 +1,39 @@
+prompt: "make a flappy bird clone in python using pygame"
+project_directory: "C:/rpo"
+
+models:
+  enhancer_path: "C:/Users/shado/.lmstudio/models/lmstudio-community/gemma-4-E2B-it-GGUF/gemma-4-E2B-it-Q6_K.gguf"
+  planner_path: "C:/Users/shado/.lmstudio/models/lmstudio-community/gemma-4-E2B-it-GGUF/gemma-4-E2B-it-Q6_K.gguf"
+  spec_writer_path: "C:/Users/shado/.lmstudio/models/lmstudio-community/gemma-4-E2B-it-GGUF/gemma-4-E2B-it-Q6_K.gguf"
+  coder_path: "C:/Users/shado/.lmstudio/models/lmstudio-community/gemma-4-E2B-it-GGUF/gemma-4-E2B-it-Q6_K.gguf"
+  reviewer_path: "C:/Users/shado/.lmstudio/models/lmstudio-community/gemma-4-E2B-it-GGUF/gemma-4-E2B-it-Q6_K.gguf"
+  coder_temperature: 0.1
+  reviewer_temperature: 0.1
+
+llama:
+  server_path: "C:/Users/shado/AppData/Local/Microsoft/WinGet/Packages/ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe"
+  cli_path: "C:/Users/shado/AppData/Local/Microsoft/WinGet/Packages/ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe"
+  context_size: 16384
+  gpu_layers: -1
+  threads: 4
+  temperature: 0.6
+  max_tokens: 32768
+  host: "127.0.0.1"
+  port: 8080
+  startup_timeout_seconds: 120
+
+mcp:
+  json_path: ""
+  enabled: true
+  mcpServers:
+    qwen3-mcp:
+      command: "node"
+      args:
+        - "C:/mcp/qwen3_mcp/src/index.js"
+      cwd: "C:/mcp/qwen3_mcp"
+
+runtime:
+  python_executable: "python"
+  max_retry_attempts: 2
+  output_language: "python"
+  run_generated_tests: false

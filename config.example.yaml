@@ -1,0 +1,37 @@
+prompt: "{user.enter.prompt}"
+project_directory: "{user.enter.project_directory}"
+
+models:
+  enhancer_path: "{user.enter.enhancer_path}"
+  planner_path: "{user.enter.planner_path}"
+  spec_writer_path: "{user.enter.spec_writer_path}"
+  coder_path: "{user.enter.coder_path}"
+  reviewer_path: "{user.enter.reviewer_path}"
+  enhancer_temperature: null
+  planner_temperature: null
+  spec_writer_temperature: null
+  coder_temperature: null
+  reviewer_temperature: null
+
+llama:
+  server_path: "{user.enter.llama_server_path}"
+  cli_path: "{user.enter.llama_cli_path}"
+  context_size: 16384
+  gpu_layers: -1
+  threads: 4
+  temperature: 0.6
+  max_tokens: 16384
+  host: "127.0.0.1"
+  port: 8080
+  startup_timeout_seconds: 120
+
+mcp:
+  json_path: "{user.enter.mcp_json_path}"
+  enabled: false
+  mcpServers: {}
+
+runtime:
+  python_executable: "{user.enter.python_executable}"
+  max_retry_attempts: 2
+  output_language: "python"
+  run_generated_tests: false
